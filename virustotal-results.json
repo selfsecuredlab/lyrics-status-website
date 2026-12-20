@@ -1,15 +1,15 @@
 {
   "schemaVersion": 2,
-  "release": "v2.0.1",
-  "updatedAt": "2026-12-13T04:45:59.584Z",
+  "release": "v2.1.0",
+  "updatedAt": "2026-12-20T12:45:38.312Z",
   "files": {
-    "LyricsStatus-2.0.1-1.x86_64.rpm": {
-      "name": "LyricsStatus-2.0.1-1.x86_64.rpm",
-      "downloadUrl": "https://github.com/selfsecuredlab/lyrics-status/releases/download/v2.0.1/LyricsStatus-2.0.1-1.x86_64.rpm",
-      "sha256": "e68fdb9768217f72a1f3709541afc3cd6461d7f33d766e9a019578fc2901fb21",
-      "reportUrl": "https://www.virustotal.com/gui/file/e68fdb9768217f72a1f3709541afc3cd6461d7f33d766e9a019578fc2901fb21/detection",
+    "LyricsStatus-2.1.0-1.x86_64.rpm": {
+      "name": "LyricsStatus-2.1.0-1.x86_64.rpm",
+      "downloadUrl": "https://github.com/selfsecuredlab/lyrics-status/releases/download/v2.1.0/LyricsStatus-2.1.0-1.x86_64.rpm",
+      "sha256": "7024e856fca64fa35762219b4b1f0a780eaccb0457255dd4e92781c4b0c2b6f9",
+      "reportUrl": "https://www.virustotal.com/gui/file/7024e856fca64fa35762219b4b1f0a780eaccb0457255dd4e92781c4b0c2b6f9/detection",
       "status": "available",
-      "lastAnalysisDate": "2026-11-21T07:27:32.000Z",
+      "lastAnalysisDate": "2026-12-20T05:23:01.000Z",
       "stats": {
         "malicious": 0,
         "suspicious": 0,
@@ -18,34 +18,34 @@
         "timeout": 0,
         "confirmed-timeout": 0,
         "failure": 0,
-        "type-unsupported": 13
-      }
-    },
-    "LyricsStatus_2.0.1_amd64.AppImage": {
-      "name": "LyricsStatus_2.0.1_amd64.AppImage",
-      "downloadUrl": "https://github.com/selfsecuredlab/lyrics-status/releases/download/v2.0.1/LyricsStatus_2.0.1_amd64.AppImage",
-      "sha256": "caa0141d5457814394f03daf24312372d6fd32dba91ecfb6fe81f43d0974a860",
-      "reportUrl": "https://www.virustotal.com/gui/file/caa0141d5457814394f03daf24312372d6fd32dba91ecfb6fe81f43d0974a860/detection",
-      "status": "available",
-      "lastAnalysisDate": "2026-11-21T07:29:36.000Z",
-      "stats": {
-        "malicious": 0,
-        "suspicious": 0,
-        "harmless": 0,
-        "undetected": 61,
-        "timeout": 0,
-        "confirmed-timeout": 0,
-        "failure": 1,
         "type-unsupported": 12
       }
     },
-    "LyricsStatus_2.0.1_amd64.deb": {
-      "name": "LyricsStatus_2.0.1_amd64.deb",
-      "downloadUrl": "https://github.com/selfsecuredlab/lyrics-status/releases/download/v2.0.1/LyricsStatus_2.0.1_amd64.deb",
-      "sha256": "df9f84ba8f45230e2ccdb294ef1eb4693a280deb1b69ac0531ece1c97c4e39d4",
-      "reportUrl": "https://www.virustotal.com/gui/file/df9f84ba8f45230e2ccdb294ef1eb4693a280deb1b69ac0531ece1c97c4e39d4/detection",
+    "LyricsStatus_2.1.0_amd64.AppImage": {
+      "name": "LyricsStatus_2.1.0_amd64.AppImage",
+      "downloadUrl": "https://github.com/selfsecuredlab/lyrics-status/releases/download/v2.1.0/LyricsStatus_2.1.0_amd64.AppImage",
+      "sha256": "73d4e227a5fd2dd7e61e2f97f8a47ea1ac14111859a23f9824c4f3a9fdb90ab3",
+      "reportUrl": "https://www.virustotal.com/gui/file/73d4e227a5fd2dd7e61e2f97f8a47ea1ac14111859a23f9824c4f3a9fdb90ab3/detection",
       "status": "available",
-      "lastAnalysisDate": "2026-11-21T07:31:09.000Z",
+      "lastAnalysisDate": "2026-12-20T05:24:35.000Z",
+      "stats": {
+        "malicious": 0,
+        "suspicious": 0,
+        "harmless": 0,
+        "undetected": 62,
+        "timeout": 1,
+        "confirmed-timeout": 0,
+        "failure": 0,
+        "type-unsupported": 10
+      }
+    },
+    "LyricsStatus_2.1.0_amd64.deb": {
+      "name": "LyricsStatus_2.1.0_amd64.deb",
+      "downloadUrl": "https://github.com/selfsecuredlab/lyrics-status/releases/download/v2.1.0/LyricsStatus_2.1.0_amd64.deb",
+      "sha256": "e0d367a472b31fb44aaf7ddda613836399d76ce5dd05ba769a1861cef5f0e2aa",
+      "reportUrl": "https://www.virustotal.com/gui/file/e0d367a472b31fb44aaf7ddda613836399d76ce5dd05ba769a1861cef5f0e2aa/detection",
+      "status": "available",
+      "lastAnalysisDate": "2026-12-20T05:26:38.000Z",
       "stats": {
         "malicious": 0,
         "suspicious": 0,
@@ -54,61 +54,61 @@
         "timeout": 0,
         "confirmed-timeout": 0,
         "failure": 0,
-        "type-unsupported": 13
+        "type-unsupported": 12
       }
     },
-    "LyricsStatus_2.0.1_universal.dmg": {
-      "name": "LyricsStatus_2.0.1_universal.dmg",
-      "downloadUrl": "https://github.com/selfsecuredlab/lyrics-status/releases/download/v2.0.1/LyricsStatus_2.0.1_universal.dmg",
-      "sha256": "fdc9e561057545f5ae1cf07a58bfb4de0970de6d4a1e1f78fb8c18d18df1557e",
-      "reportUrl": "https://www.virustotal.com/gui/file/fdc9e561057545f5ae1cf07a58bfb4de0970de6d4a1e1f78fb8c18d18df1557e/detection",
+    "LyricsStatus_2.1.0_universal.dmg": {
+      "name": "LyricsStatus_2.1.0_universal.dmg",
+      "downloadUrl": "https://github.com/selfsecuredlab/lyrics-status/releases/download/v2.1.0/LyricsStatus_2.1.0_universal.dmg",
+      "sha256": "090c550605be425d6a8cc2f9cd801c684b72953ed40a1d023c79a422231044d3",
+      "reportUrl": "https://www.virustotal.com/gui/file/090c550605be425d6a8cc2f9cd801c684b72953ed40a1d023c79a422231044d3/detection",
       "status": "available",
-      "lastAnalysisDate": "2026-11-21T07:32:42.000Z",
+      "lastAnalysisDate": "2026-12-20T05:27:41.000Z",
       "stats": {
-        "malicious": 0,
+        "malicious": 1,
         "suspicious": 0,
         "harmless": 0,
-        "undetected": 61,
-        "timeout": 0,
+        "undetected": 55,
+        "timeout": 5,
         "confirmed-timeout": 0,
         "failure": 0,
-        "type-unsupported": 13
+        "type-unsupported": 12
       }
     },
-    "LyricsStatus_2.0.1_x64-setup.exe": {
-      "name": "LyricsStatus_2.0.1_x64-setup.exe",
-      "downloadUrl": "https://github.com/selfsecuredlab/lyrics-status/releases/download/v2.0.1/LyricsStatus_2.0.1_x64-setup.exe",
-      "sha256": "fd4d450639846cfd721c26f01e115f526bd505dca6f3276f9a4d63bcdd617b91",
-      "reportUrl": "https://www.virustotal.com/gui/file/fd4d450639846cfd721c26f01e115f526bd505dca6f3276f9a4d63bcdd617b91/detection",
+    "LyricsStatus_2.1.0_x64-setup.exe": {
+      "name": "LyricsStatus_2.1.0_x64-setup.exe",
+      "downloadUrl": "https://github.com/selfsecuredlab/lyrics-status/releases/download/v2.1.0/LyricsStatus_2.1.0_x64-setup.exe",
+      "sha256": "ed1a7073dc3da316b607d2b60cea15fefd78e3a945c44378fb5970f1d1c011c8",
+      "reportUrl": "https://www.virustotal.com/gui/file/ed1a7073dc3da316b607d2b60cea15fefd78e3a945c44378fb5970f1d1c011c8/detection",
       "status": "available",
-      "lastAnalysisDate": "2026-12-13T01:57:23.000Z",
+      "lastAnalysisDate": "2026-12-20T05:30:14.000Z",
       "stats": {
         "malicious": 3,
         "suspicious": 0,
         "harmless": 0,
-        "undetected": 65,
+        "undetected": 66,
         "timeout": 0,
-        "confirmed-timeout": 1,
+        "confirmed-timeout": 0,
         "failure": 0,
         "type-unsupported": 4
       }
     },
     "LyricsStatus_universal.app.tar.gz": {
       "name": "LyricsStatus_universal.app.tar.gz",
-      "downloadUrl": "https://github.com/selfsecuredlab/lyrics-status/releases/download/v2.0.1/LyricsStatus_universal.app.tar.gz",
-      "sha256": "113ab5c7145ad50d0eb5cfa11c61c5b2b642647df6472ba36b4797a84b439cc5",
-      "reportUrl": "https://www.virustotal.com/gui/file/113ab5c7145ad50d0eb5cfa11c61c5b2b642647df6472ba36b4797a84b439cc5/detection",
+      "downloadUrl": "https://github.com/selfsecuredlab/lyrics-status/releases/download/v2.1.0/LyricsStatus_universal.app.tar.gz",
+      "sha256": "bd77b9a96b4f08d454bb7df82c9ee2285df9b131f8cb61ae9efadefd6eb8f407",
+      "reportUrl": "https://www.virustotal.com/gui/file/bd77b9a96b4f08d454bb7df82c9ee2285df9b131f8cb61ae9efadefd6eb8f407/detection",
       "status": "available",
-      "lastAnalysisDate": "2026-11-21T07:35:18.000Z",
+      "lastAnalysisDate": "2026-12-20T12:43:36.000Z",
       "stats": {
         "malicious": 0,
         "suspicious": 0,
         "harmless": 0,
-        "undetected": 62,
-        "timeout": 0,
+        "undetected": 61,
+        "timeout": 1,
         "confirmed-timeout": 0,
         "failure": 0,
-        "type-unsupported": 12
+        "type-unsupported": 11
       }
     }
   }
