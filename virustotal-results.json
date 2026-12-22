@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "release": "v2.1.0",
-  "updatedAt": "2026-12-20T12:45:38.312Z",
+  "updatedAt": "2026-12-22T14:27:55.018Z",
   "files": {
     "LyricsStatus-2.1.0-1.x86_64.rpm": {
       "name": "LyricsStatus-2.1.0-1.x86_64.rpm",
@@ -63,13 +63,13 @@
       "sha256": "090c550605be425d6a8cc2f9cd801c684b72953ed40a1d023c79a422231044d3",
       "reportUrl": "https://www.virustotal.com/gui/file/090c550605be425d6a8cc2f9cd801c684b72953ed40a1d023c79a422231044d3/detection",
       "status": "available",
-      "lastAnalysisDate": "2026-12-20T05:27:41.000Z",
+      "lastAnalysisDate": "2026-12-22T00:59:45.000Z",
       "stats": {
-        "malicious": 1,
+        "malicious": 0,
         "suspicious": 0,
         "harmless": 0,
-        "undetected": 55,
-        "timeout": 5,
+        "undetected": 62,
+        "timeout": 0,
         "confirmed-timeout": 0,
         "failure": 0,
         "type-unsupported": 12
